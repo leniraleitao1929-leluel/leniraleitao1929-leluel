@@ -1,0 +1,223 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>O Escritório · Estudo de caso</title><meta name="description" content="O Escritório da LELUEL: 12 secções para encontrar clientes no Google Maps, ver pedidos de trabalho com orçamento no Farol, contactar sem insistir, preparar ofertas com a tabela de preços e ver os números reais.">
+<meta property="og:title" content="O Escritório · Estudo de caso"><meta property="og:image" content="https://leniraleitao1929-leluel.github.io/leniraleitao1929-leluel/projetos/escritorio.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap"><style>
+:root{--hero:#0f0c29;--hero-2:#1e1b4b;--accent:#8b5cf6;--accent-ink:#6d28d9;--on-accent:#ffffff;--ghost-border:rgba(196,181,253,.6);--hero-eyebrow:#fde68a;--bg:#f7f5ff;--surface:#ffffff;--ink:#1e1b4b;--muted:#4c4677;--line:#ddd6fe;--ok:#047857;--warn:#be185d;--on-hero:#f5f3ff;--on-hero-soft:#c9c2f2;--font-display:"Fraunces", Georgia, serif;--font-body:Manrope, "Segoe UI", system-ui, sans-serif;--font-mono:Manrope, "Segoe UI", system-ui, sans-serif;--display-weight:500;--em-style:italic;--brand-tracking:.2em;--font-h3:"Fraunces", Georgia, serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:1.125rem;line-height:1.65}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--accent);color:var(--on-accent);padding:8px 14px;border-radius:8px;font-weight:700;z-index:20}
+.skip:focus{left:16px}
+.wrap{max-width:62rem;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--font-display);text-wrap:balance;line-height:1.12;margin:0}
+h2{font-size:clamp(1.7rem,4vw,2.3rem);font-weight:var(--display-weight);letter-spacing:-0.01em}
+h3{font-size:1.25rem;font-weight:700;font-family:var(--font-h3,var(--font-display))}
+p{margin:0}
+.eyebrow{font-family:var(--font-mono);font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-ink);font-weight:600}
+.prose{max-width:40rem;display:grid;gap:1rem}
+.muted{color:var(--muted)}
+.back{display:inline-block;font-size:.95rem;color:var(--on-hero-soft);text-decoration:none;margin-bottom:.4rem}
+.back:hover{color:var(--on-hero)}
+.hero{background:linear-gradient(140deg,var(--hero) 0%,var(--hero-2) 100%);color:var(--on-hero)}
+.hero .wrap{padding-block:3rem 3rem;display:grid;gap:1.5rem}
+.brand{display:flex;align-items:center;gap:.8rem}
+.brand .mark{width:38px;height:38px;border-radius:10px;background:var(--accent);display:grid;place-items:center;color:var(--on-accent);font-family:var(--font-display);font-weight:800;font-size:1.2rem}
+.brand b{font-family:var(--font-display);font-size:1.3rem;font-weight:700;letter-spacing:var(--brand-tracking)}
+.hero h1{font-size:clamp(2.3rem,7vw,4.2rem);font-weight:var(--display-weight);letter-spacing:-0.02em;max-width:18ch}
+.hero h1 em{font-style:var(--em-style);color:var(--accent);font-family:var(--font-em,inherit);font-weight:var(--em-weight,inherit)}
+.hero .lede{font-size:1.25rem;color:var(--on-hero-soft);max-width:40rem}
+.hero .lede strong{color:var(--on-hero)}
+.links{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.8rem 1.25rem;border-radius:999px;font-weight:700;text-decoration:none;font-size:1.05rem}
+.btn.solid{background:var(--accent);color:var(--on-accent)}
+.btn.ghost{border:2px solid var(--ghost-border,rgba(255,255,255,.45));color:var(--on-hero)}
+.facts{display:flex;flex-wrap:wrap;gap:.5rem 1.6rem;font-family:var(--font-mono);font-size:.9rem;color:var(--on-hero-soft)}
+.facts b{color:var(--on-hero);font-weight:600}
+section.block{padding-block:3.5rem;border-bottom:1px solid var(--line)}
+section.block>.wrap{display:grid;gap:1.6rem}
+.head{display:grid;gap:.6rem}
+.quote{border-left:5px solid var(--accent);padding:.4rem 0 .4rem 1.2rem;font-size:1.3rem;font-family:var(--font-display);font-weight:500;max-width:40rem}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1rem}
+.feat{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1.2rem 1.3rem;display:grid;gap:.4rem;align-content:start}
+.feat .say{font-family:var(--font-mono);font-size:.85rem;color:var(--accent-ink)}
+.group-label{font-family:var(--font-h3,var(--font-display));font-weight:700;font-size:1.05rem;display:flex;align-items:center;gap:.6rem}
+.group-label::after{content:"";flex:1;height:1px;background:var(--line)}
+.flow{list-style:none;margin:0;padding:0;display:grid;counter-reset:passo}
+.flow li{counter-increment:passo;display:grid;grid-template-columns:3rem minmax(0,1fr);gap:1rem;padding-bottom:1.4rem;position:relative}
+.flow li::before{content:counter(passo);width:3rem;height:3rem;border-radius:50%;background:var(--hero);color:var(--on-hero);display:grid;place-items:center;font-family:var(--font-display);font-weight:800;font-size:1.2rem}
+.flow li:not(:last-child)::after{content:"";position:absolute;left:1.5rem;top:3rem;bottom:0;width:2px;background:var(--line)}
+.flow .who{font-family:var(--font-mono);font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.flow h3{margin-top:.1rem}
+.stack{display:grid;gap:.8rem}
+.tool{display:grid;grid-template-columns:minmax(0,13rem) minmax(0,1fr);gap:.4rem 1.4rem;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1rem 1.2rem}
+.tool .name{font-family:var(--font-h3,var(--font-display));font-weight:700;font-size:1.1rem}
+.tool .kind{font-family:var(--font-mono);font-size:.78rem;color:var(--muted);display:block;font-weight:400;margin-top:.15rem}
+@media (max-width:640px){.tool{grid-template-columns:minmax(0,1fr)}}
+.lessons{display:grid;gap:.9rem}
+.lesson{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.2rem;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.25rem}
+.lesson .tag{font-family:var(--font-mono);font-size:.75rem;text-transform:uppercase;letter-spacing:.1em;display:block;margin-bottom:.3rem}
+.lesson .tag.prob{color:var(--warn)}
+.lesson .tag.fix{color:var(--ok)}
+@media (max-width:640px){.lesson{grid-template-columns:minmax(0,1fr);gap:.7rem}}
+.numbers{display:grid;grid-template-columns:repeat(auto-fit,minmax(10rem,1fr));gap:1rem}
+.num{border-top:4px solid var(--accent);padding-top:.7rem}
+.num b{display:block;font-family:var(--font-display);font-size:2.3rem;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.05}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:1rem;align-items:start}
+.shots figure{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.shots img{display:block;width:100%;height:auto}
+.shots figcaption{padding:.6rem .9rem;font-size:.95rem;color:var(--muted)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:1.6rem}
+.list{margin:0;padding-left:1.2rem;display:grid;gap:.55rem}
+.list li::marker{color:var(--accent-ink)}
+.role{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--hero-2);border-radius:12px;padding:1.4rem 1.5rem;display:grid;gap:.8rem;max-width:44rem}
+.chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.6rem}
+.chips li{background:var(--surface);border:1px solid var(--line);border-radius:1.1rem 1.1rem 1.1rem .3rem;padding:.55rem 1rem;font-size:1.05rem}
+footer{padding-block:2.5rem 3rem}
+footer .wrap{display:grid;gap:.6rem;color:var(--muted);font-size:.95rem}
+@media (prefers-color-scheme:dark){:root{--bg:#0f0c29;--surface:#1a1640;--ink:#f5f3ff;--muted:#c9c2f2;--line:#2e2a63;--accent-ink:#c4b5fd;--ok:#6ee7b7;--warn:#f9a8d4;color-scheme:dark}}
+.hero{background:radial-gradient(700px 420px at 88% -10%,rgba(109,40,217,.55) 0%,transparent 60%),radial-gradient(600px 380px at 0% 110%,rgba(190,24,93,.35) 0%,transparent 60%),var(--hero)}
+.hero h1 em{color:#c4b5fd}
+.btn.solid{background:linear-gradient(100deg,#6d28d9,#be185d);color:#fff}
+.brand img{width:44px;height:44px}
+.eyebrow{letter-spacing:.22em;font-weight:700;font-size:.74rem}
+h3{font-size:1.3rem;font-weight:600}
+.num b{font-weight:500;color:var(--accent-ink)}
+.flow li::before{background:linear-gradient(135deg,#6d28d9,#be185d);color:#fff;font-weight:600}
+.feat .say{color:var(--accent-ink)}
+.shots figure.wide{grid-column:1/-1}
+.badge{display:inline-block;font-family:var(--font-mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;padding:.15rem .55rem;border-radius:999px;background:rgba(253,230,138,.18);color:var(--accent-ink);font-weight:700}
+</style>
+<style>.cena{margin:0;background:#0f0c29;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.cena video,.cena img{display:block;width:100%;height:auto}
+.cena figcaption{padding:.6rem .9rem;font-size:.95rem;color:var(--on-hero-soft);background:#0f0c29}
+.rule{background:var(--surface);border:2px solid var(--accent);border-radius:14px;padding:1.2rem 1.4rem;display:grid;gap:.7rem;max-width:44rem}</style>
+</head><body>
+<a class="skip" href="#problema">Saltar para o conteúdo</a>
+<header class="hero"><div class="wrap">
+<a class="back" href="../index.html">← Todos os projetos de Lenira Leitão</a>
+<p class="eyebrow" style="color:var(--hero-eyebrow)">Estudo de caso · Ferramenta interna da LELUEL · Vendas, 2026</p>
+<h1>O Escritório: <em>do mapa ao cliente que paga.</em></h1>
+<p class="lede">O Escritório é a parte privada do painel da LELUEL onde trato das vendas. Em <strong>12 secções</strong>, pela ordem do trabalho, encontro negócios a quem o meu trabalho faz falta, sei o que dizer a cada um, preparo a oferta com os preços da tabela e vejo os <strong>números reais</strong> de cada semana. Tem também um <strong>Farol</strong> que mostra pedidos de trabalho que clientes já publicaram, com orçamento.</p>
+<div class="links">
+<a class="btn solid" href="#ecras">Ver os ecrãs</a>
+<a class="btn ghost" href="#regra">A regra da casa</a>
+</div>
+<p class="facts"><span><b>12</b> secções</span><span><b>1</b> mensagem e <b>1</b> lembrete, nunca mais</span><span><b>0</b> números inventados</span><span><b>97</b> testes automáticos</span></p>
+</div></header><main>
+
+<section class="block" id="problema" aria-labelledby="t-problema"><div class="wrap"><div class="head"><p class="eyebrow">Porque nasceu</p><h2 id="t-problema">Fazer bons sites não chega: é preciso encontrar quem precisa deles</h2></div><div class="prose">
+<p>Eu sei fazer sites, CRM e assistentes de IA. A parte difícil era outra: saber a quem oferecer, o que dizer sem parecer publicidade, quando voltar a falar e quanto pedir. Tudo isto vivia em notas soltas, folhas de cálculo e na memória.</p>
+<p>Quis um só lugar que me levasse do primeiro contacto até ao cliente que paga, com o próximo passo de cada dia. E com uma condição: nada de técnicas agressivas. O Escritório ajuda a vender com verdade, ou não ajuda.</p>
+<p class="quote">«Encontrar, contactar, conversar e fechar. Sem insistir.»</p>
+</div></div></section>
+
+<section class="block" aria-labelledby="t-faz"><div class="wrap"><div class="head"><p class="eyebrow">O que entreguei</p><h2 id="t-faz">As 12 secções, pela ordem do trabalho</h2><p class="muted prose">Cada secção tem uma frase de ajuda, e o botão «?» abre o guia completo do Escritório.</p></div>
+<p class="group-label">Saber para onde ir</p><div class="features">
+<div class="feat"><h3>Mapa de rota</h3><p>O caminho de um negócio encontrado até cliente que paga, em 5 passos. Mostra quantos contactos pedem ação hoje e abre a lista certa com um toque.</p></div>
+<div class="feat"><h3>Retrato do cliente</h3><p>Como pensa cada tipo de cliente (escritórios de advogados e ateliers de interiores e obras): o que se vê de fora, o que o preocupa, o que quer mesmo, o que vai dizer e como responder. Duas pessoas típicas, com nomes inventados, e as palavras a usar e a evitar.</p><p class="say">«Na advocacia não se pode fazer publicidade.»</p></div>
+</div>
+<p class="group-label">Encontrar</p><div class="features">
+<div class="feat"><h3>Encontrar clientes</h3><p>Procura negócios no Google Maps por tipo e cidade, em lista ou no mapa. Cada cartão diz o que falta, só com o que o Google mostra: sem site, só Instagram, fecha ao almoço, fechado ao sábado, poucas avaliações, concorrentes a menos de 1 km.</p><p class="say">«Sugestão: Ateliers e Obras · 1.590 € + 59 €/mês»</p></div>
+<div class="feat"><h3>Farol</h3><p>Pedidos de trabalho que clientes já publicaram na Freelancer.com, com orçamento, nos temas da LELUEL: sites, marketing, design, vídeo, textos, IA e apps. Os mais quentes aparecem primeiro: recentes, com poucas propostas e com bom orçamento. Escrevo o que sei fazer e o farol aponta para onde há mais pedidos.</p></div>
+<div class="feat"><h3>Concursos públicos</h3><p>Uma segunda aba do Farol lê os anúncios dos concursos públicos de Portugal (dados abertos do Portal BASE) e mostra só os abertos que pedem sites, marketing, design ou vídeo.</p></div>
+</div>
+<p class="group-label">Contactar e acompanhar</p><div class="features">
+<div class="feat"><h3>Contactos</h3><p>A mensagem certa para cada passo, já escrita e fácil de mudar. Envio pelo meu canal e marco aqui. Se não responderem, o lembrete aparece 7 dias depois. Um só: depois disso, arquiva-se.</p></div>
+<div class="feat"><h3>Resultados</h3><p>Os números reais: quem respondeu, quem virou cliente, o funil, os contactos por semana (em linha ou em barras), os resultados por tipo de cliente e o dinheiro em jogo, sempre marcado como estimativa.</p></div>
+</div>
+<p class="group-label">Conversar e fechar</p><div class="features">
+<div class="feat"><h3>Ofertas e preços</h3><p>O pacote certo para cada contacto, com os preços da minha tabela e «o que muda» em cada um. A calculadora «Quando se paga?» diz quantos clientes novos pagam o primeiro ano, só com os números que o cliente me der.</p><p class="say">«Paga-se com 2 clientes novos nesse ano.»</p></div>
+<div class="feat"><h3>Guiões de chamada</h3><p>A videochamada de 20 minutos em 5 passos, e o que responder às dúvidas mais comuns: 8 para ateliers e obras, 7 para advogados.</p></div>
+<div class="feat"><h3>Veja como ficaria</h3><p>Uma prévia com o nome e a cor do cliente, para mostrar na videochamada. A cor do texto escolhe-se sozinha para se ler bem, e a prévia diz sempre que as imagens e os valores são de exemplo.</p></div>
+<div class="feat"><h3>Landing pages</h3><p>Uma página por tipo de negócio, para enviar com a mensagem: ateliers de interiores e obras, e escritórios de advogados. Só se faz a página de um setor quando há um caso real para mostrar.</p></div>
+</div>
+<p class="group-label">Serviços e presença</p><div class="features">
+<div class="feat"><h3>Agente 24/7</h3><p>Prepara o assistente de IA de um cliente em minutos. Colo o endereço do site, o painel lê-o e preenche a ficha só com o que lá está escrito. Depois posso experimentar o agente como se fosse um cliente, na videochamada.</p></div>
+<div class="feat"><h3>Conteúdos</h3><p>Publicações prontas para o meu Instagram e LinkedIn, com plano: 12 para falar com ateliers e obras e 12 para advogados.</p></div>
+</div>
+</div></section>
+
+<section class="block" id="ecras" aria-labelledby="t-shots"><div class="wrap"><div class="head"><p class="eyebrow">Ecrãs</p><h2 id="t-shots">Como se vê</h2><p class="muted prose">As capturas usam negócios fictícios («Atelier Exemplo») e números de exemplo. Os pedidos do Farol são anúncios públicos da Freelancer.com. Nenhum cliente real aparece aqui.</p></div>
+<figure class="cena"><video id="farol-video" poster="img/escritorio-farol-final.jpg" autoplay muted playsinline controls preload="metadata" aria-label="O farol acende-se e cada luz no mar é um resultado"><source src="img/escritorio-farol.webm" type="video/webm"><source src="img/escritorio-farol.mp4" type="video/mp4"></video><figcaption>O momento do Farol: a luz varre o mar e cada boia que acende é um resultado</figcaption></figure>
+<div class="shots">
+<figure class="wide"><img src="img/escritorio-farol.jpg" alt="O Farol: 15 pedidos quentes, filtros por tema, idioma e orçamento, e os cartões dos pedidos" loading="lazy" width="1440" height="1880"><figcaption>O Farol: pedidos com orçamento, os mais quentes primeiro</figcaption></figure>
+<figure class="wide"><img src="img/escritorio-encontrar.jpg" alt="Encontrar clientes em lista: cada negócio com os sinais do que lhe falta e o pacote sugerido" loading="lazy" width="1440" height="920"><figcaption>Encontrar clientes: o que falta a cada negócio e o pacote sugerido</figcaption></figure>
+<figure class="wide"><img src="img/escritorio-mapa.jpg" alt="Os mesmos negócios no mapa, com a ficha do negócio escolhido ao lado" loading="lazy" width="1440" height="530"><figcaption>O mesmo, no mapa</figcaption></figure>
+<figure class="wide"><img src="img/escritorio-retrato.jpg" alt="Retrato do cliente: escritórios de advogados, o que se vê de fora, o que os preocupa e duas pessoas típicas" loading="lazy" width="1440" height="1080"><figcaption>Retrato do cliente</figcaption></figure>
+<figure class="wide"><img src="img/escritorio-agente-site.jpg" alt="Agente 24/7: o endereço do site do cliente lido e a ficha preenchida com 6 campos" loading="lazy" width="1440" height="900"><figcaption>Agente 24/7: ler o site do cliente</figcaption></figure>
+<figure class="wide"><img src="img/escritorio-agente-conversa.jpg" alt="Experimentar o agente: uma conversa de teste sobre o preço de um projeto" loading="lazy" width="1440" height="900"><figcaption>Experimentar o agente, como se fosse um cliente</figcaption></figure>
+<figure class="wide"><img src="img/escritorio-ofertas.jpg" alt="A calculadora Quando se paga, com o custo do primeiro ano e quantos clientes o pagam" loading="lazy" width="1440" height="975"><figcaption>Ofertas: «Quando se paga?»</figcaption></figure>
+<figure class="wide"><img src="img/escritorio-resultados.jpg" alt="Resultados: respostas, funil, contactos por semana, resultados por tipo de cliente e dinheiro em jogo" loading="lazy" width="1440" height="2093"><figcaption>Resultados, com números de exemplo</figcaption></figure>
+<figure class="wide"><img src="img/escritorio-linha.jpg" alt="Gráfico em linha dos contactos por semana, com o total, os advogados e os ateliers" loading="lazy" width="1800" height="555"><figcaption>Os contactos por semana, em linha, com os picos à vista</figcaption></figure>
+<figure class="wide"><img src="img/escritorio-ajuda.jpg" alt="O guia Como usar o Escritório, aberto pelo botão de ajuda" loading="lazy" width="1440" height="900"><figcaption>O botão «?»: o guia de todas as secções</figcaption></figure>
+<figure><img src="img/escritorio-farol-telemovel.jpg" alt="O Farol no telemóvel" loading="lazy" width="390" height="1060"><figcaption>O Farol no telemóvel</figcaption></figure>
+<figure><img src="img/escritorio-mapa-telemovel.jpg" alt="O mapa de negócios no telemóvel, com a ficha por baixo" loading="lazy" width="390" height="1000"><figcaption>O mapa no telemóvel</figcaption></figure>
+<figure><img src="img/escritorio-agente-telemovel.jpg" alt="A conversa de teste do agente no telemóvel" loading="lazy" width="390" height="1100"><figcaption>O agente no telemóvel</figcaption></figure>
+</div></div></section>
+
+<section class="block" aria-labelledby="t-pedido"><div class="wrap"><div class="head"><p class="eyebrow">Por dentro</p><h2 id="t-pedido">De um negócio no mapa a um cliente que paga</h2></div><ol class="flow">
+<li><div><span class="who">Eu</span><h3>Encontro</h3><p>Escolho um tipo de negócio e uma cidade. O painel traz os negócios do Google Maps, diz o que falta a cada um e sugere o pacote. Os que escolho vão para Contactos com a primeira mensagem pronta.</p></div></li>
+<li><div><span class="who">Eu</span><h3>Contacto, uma vez</h3><p>Uma mensagem curta, com um elogio verdadeiro e um pormenor do site deles. Sem preço, só a oferta do diagnóstico grátis. Marco como enviada.</p></div></li>
+<li><div><span class="who">Automático</span><h3>O lembrete aparece aos 7 dias</h3><p>Se não houver resposta, o Escritório lembra-me uma vez. Depois disso, o contacto é arquivado. Se disserem que não, agradeço e não volto a contactar.</p></div></li>
+<li><div><span class="who">Cliente</span><h3>Conversamos</h3><p>Quem responde recebe o diagnóstico do site e o convite para 20 minutos de videochamada. Uso o guião, mostro a prévia com o nome do negócio e, se fizer sentido, experimentamos o agente.</p></div></li>
+<li><div><span class="who">Eu</span><h3>Fecho com a tabela</h3><p>O pacote sugerido, os preços da tabela, «Quando se paga?» com os números do cliente e a proposta em PDF. Os Resultados mostram como correu a semana.</p></div></li>
+</ol></div></section>
+
+<section class="block" id="regra" aria-labelledby="t-regra"><div class="wrap"><div class="head"><p class="eyebrow">A regra da casa</p><h2 id="t-regra">A forma LELUEL de contactar</h2></div><div class="rule">
+<ul class="list">
+<li>Uma primeira mensagem, um só lembrete ao fim de 7 dias, e depois arquiva-se.</li>
+<li>Nunca insistir, nunca criar urgência falsa («só hoje», «últimas vagas»), nunca usar medo.</li>
+<li>Se disserem que não, agradecer e não voltar a contactar.</li>
+<li>Falar só do que é verdade: o diagnóstico do site, os casos reais com autorização e os preços da tabela.</li>
+</ul>
+<p class="muted">Esta regra está escrita no próprio Escritório, no guia do botão «?», e o código segue-a: o lembrete só aparece uma vez.</p>
+</div></div></section>
+
+<section class="block" id="como-foi-feita" aria-labelledby="t-feita"><div class="wrap"><div class="head"><p class="eyebrow">Como foi feito</p><h2 id="t-feita">Tecnologias</h2></div><div class="stack">
+<div class="tool"><p class="name">React, TanStack Start e Tailwind<span class="kind">o painel</span></p><p>Dentro do painel da LELUEL, só para a conta de administradora. Cada pedido ao servidor confirma a sessão e o papel de administradora antes de responder.</p></div>
+<div class="tool"><p class="name">Google Places<span class="kind">Encontrar clientes</span></p><p>Pesquisa por texto, com a localização e o horário de cada negócio. Do Google guarda-se só o identificador, o site e o telefone, como pedem as regras do Google Maps.</p></div>
+<div class="tool"><p class="name">Leaflet e OpenStreetMap<span class="kind">o mapa</span></p><p>Carregado só quando se abre o mapa, com um filtro noturno nas imagens para combinar com o painel.</p></div>
+<div class="tool"><p class="name">API da Freelancer.com<span class="kind">Farol</span></p><p>Pedidos ativos em 43 competências escolhidas à mão, em português, espanhol e inglês, com os valores convertidos para euros com as taxas da própria Freelancer.com.</p></div>
+<div class="tool"><p class="name">Dados abertos do Portal BASE<span class="kind">Concursos públicos</span></p><p>O ficheiro de anúncios do ano tem dezenas de megabytes. É lido aos poucos, sem o carregar todo, e só se guardam os concursos ainda abertos.</p></div>
+<div class="tool"><p class="name">Modelo de IA com saída estruturada<span class="kind">Agente 24/7</span></p><p>Lê o texto do site do cliente e devolve só os campos que lá encontra. A conversa de teste tem limites de mensagens e de tamanho, para controlar o custo.</p></div>
+<div class="tool"><p class="name">Canvas<span class="kind">a cena do Farol</span></p><p>Céu, mar, torre e feixe de luz desenhados em tempo real. Pára quando sai do ecrã e, com «reduzir movimento» ligado, mostra só a imagem final.</p></div>
+<div class="tool"><p class="name">Vitest e Playwright<span class="kind">verificação</span></p><p>97 testes automáticos só para o Escritório, e capturas no computador e no telemóvel antes de cada entrega.</p></div>
+</div></div></section>
+
+<section class="block" aria-labelledby="t-aprendi"><div class="wrap"><div class="head"><p class="eyebrow">Decisões</p><h2 id="t-aprendi">O que decidi e porquê</h2></div><div class="lessons">
+<div class="lesson"><div><span class="tag prob">Problema</span><p>A primeira versão do Farol mostrava concursos públicos. Ao rever, percebi que a ideia era outra: ver pedidos de trabalho que clientes já publicaram, com orçamento, para propor logo.</p></div><div><span class="tag fix">Solução</span><p>Refiz o Farol à volta dos pedidos da Freelancer.com, com temas, idioma, orçamento mínimo e pedidos guardados. Os concursos passaram para uma segunda aba, porque também são úteis.</p></div></div>
+<div class="lesson"><div><span class="tag prob">Problema</span><p>O primeiro desenho do farol parecia um desenho simples, não o trabalho de um profissional.</p></div><div><span class="tag fix">Solução</span><p>Uma cena noturna desenhada em tempo real: feixe com luz suave, reflexo no mar e boias que acendem à passagem da luz, uma por resultado. O farol aponta para o tema com mais pedidos quentes.</p></div></div>
+<div class="lesson"><div><span class="tag prob">Problema</span><p>Entre os pedidos apareciam coisas que não fazemos: explicadores, compra de seguidores e trabalhos escolares. E «Linux» contava como design, por ter «ux» no meio.</p></div><div><span class="tag fix">Solução</span><p>Uma lista do que não fazemos, que tira esses pedidos, e palavras procuradas inteiras. Os pedidos pagos à hora têm de chegar pelo menos aos 20 €/h.</p></div></div>
+<div class="lesson"><div><span class="tag prob">Problema</span><p>Muitas ferramentas de vendas prometem «mais 30 % de clientes» ou insistem até a pessoa responder.</p></div><div><span class="tag fix">Solução</span><p>Recusei um agente de insistência. «Quando se paga?» usa só os preços da tabela e os números que o cliente me der, e diz sempre que é um cenário, não uma promessa.</p></div></div>
+<div class="lesson"><div><span class="tag prob">Problema</span><p>Sem saber o que falta a um negócio, a primeira mensagem fica genérica.</p></div><div><span class="tag fix">Solução</span><p>Sinais tirados só do Google Maps: sem site, só redes sociais, fecha ao almoço, fechado ao sábado, sem horário, sem telefone, poucas avaliações e concorrentes perto. Um negócio aberto 24 horas não aparece como «fechado ao sábado».</p></div></div>
+<div class="lesson"><div><span class="tag prob">Problema</span><p>Na revisão final, a calculadora lia «1.500» como 1,5 €, e o agente de teste voltava a apresentar-se a meio da conversa.</p></div><div><span class="tag fix">Solução</span><p>Os números passaram a ser lidos à portuguesa («1.500», «1 500 €», «12,5»), e o agente recebe a saudação já feita para não a repetir. Cada correção ficou com um teste.</p></div></div>
+</div></div></section>
+
+<section class="block" aria-labelledby="t-numeros"><div class="wrap"><div class="head"><p class="eyebrow">Em números</p><h2 id="t-numeros">O Escritório em números</h2></div><div class="numbers">
+<div class="num"><b>12</b><span class="muted">secções</span></div>
+<div class="num"><b>43</b><span class="muted">competências que o Farol procura</span></div>
+<div class="num"><b>27.470</b><span class="muted">anúncios de concursos de 2026 lidos</span></div>
+<div class="num"><b>8</b><span class="muted">sinais do que falta a cada negócio</span></div>
+<div class="num"><b>97</b><span class="muted">testes automáticos</span></div>
+<div class="num"><b>21</b><span class="muted">alterações revistas, de 25 nov a 1 dez 2026</span></div>
+</div></div></section>
+
+<section class="block" aria-labelledby="t-limites"><div class="wrap"><div class="two"><div style="display:grid;gap:1rem;align-content:start"><p class="eyebrow">Com franqueza</p><h2 id="t-limites">Limites atuais</h2><ul class="list">
+<li>É uma ferramenta só para mim, dentro do painel da LELUEL. Não está à venda.</li>
+<li>Ainda falta usar tudo com clientes reais: os números dos Resultados nas capturas são de exemplo.</li>
+<li>O Farol depende da Freelancer.com e do Portal BASE; se mudarem os dados, o Farol tem de mudar também.</li>
+<li>Os concursos públicos são atualizados uma vez por semana, por isso alguns podem já ter fechado.</li>
+</ul></div><div style="display:grid;gap:1rem;align-content:start"><p class="eyebrow">A seguir</p><h2>Próximos passos</h2><ul class="list">
+<li>Usar o Escritório todas as semanas e ajustar as mensagens com as respostas reais.</li>
+<li>Juntar ao Farol mais fontes de pedidos de trabalho.</li>
+<li>Juntar novos tipos de cliente quando houver um caso real em cada setor.</li>
+<li>Rever o desenho de todas as secções, uma a uma, no computador e no telemóvel.</li>
+</ul></div></div></div></section>
+
+<section class="block" aria-labelledby="t-papel"><div class="wrap"><div class="role"><p class="eyebrow">O meu papel</p><h2 id="t-papel">Lenira Leitão</h2><p>Defini o que o Escritório tinha de fazer e a ordem das secções. Escrevi a regra da casa e recusei o que não era honesto: insistir, criar pressa, inventar números. Estudei referências de outras ferramentas de vendas para perceber o que faltava, sem copiar o aspeto. Revi cada secção e pedi as mudanças: o Farol refeito para pedidos de trabalho, o farol desenhado como um profissional desenharia, o gráfico em linha com os picos e uma revisão final ao código antes de fechar.</p><p class="muted">O código foi feito com ferramentas de IA, a partir dos meus pedidos e das minhas escolhas. Cada alteração foi revista antes de ser publicada.</p></div></div></section>
+</main>
+<footer><div class="wrap"><p>O Escritório · LELUEL · Lenira Leitão · <a href="https://leluel.lovable.app">leluel.lovable.app</a></p><p><a href="../index.html">← Voltar a todos os projetos</a></p></div></footer>
+<script>(function(){var v=document.getElementById("farol-video");if(v&&window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches){v.removeAttribute("autoplay");v.pause();}})();</script>
+</body></html>

@@ -58,6 +58,8 @@ Aquilo de que mais gosto:
 
 ♿ A tornar cada projeto acessível a quem usa leitor de ecrã
 
+`Novidade dez 2026:` Fiz o **Escritório**, a parte privada do painel da LELUEL onde trato das vendas: 12 secções para encontrar negócios no Google Maps e ver o que lhes falta, um **Farol** com pedidos de trabalho já publicados e com orçamento, mensagens com uma só regra (uma mensagem e um lembrete, nunca mais), ofertas com a minha tabela de preços e os números reais de cada semana. [Como foi feito](https://leniraleitao1929-leluel.github.io/leniraleitao1929-leluel/casos/escritorio.html)
+
 `Novidade nov 2026:` Na **[Tato Digital](https://tatodigital.lovable.app)**, as fotos recebidas no WhatsApp e no Messenger vão direto para a app: Partilhar → Tato Digital, e a app diz tudo o que vê. Pedido da minha irmã, que perdeu a visão. [Como foi feita](https://leniraleitao1929-leluel.github.io/leniraleitao1929-leluel/casos/voz-clara.html)
 
 `Novidade nov 2026:` Criei a **[LELUEL LK](https://leluel.lovable.app/lk)**, um estúdio de conteúdos com IA: a pessoa conta a sua marca e recebe 30 publicações do mês em português de Portugal, com imagens em 7 modelos, guiões de Reels com montagem automática, plano em PDF e kit do perfil. Amostra grátis e pagamento com o Stripe. Juntei também **pagamentos online** na área de cliente da LELUEL. [Como foi feito](https://leniraleitao1929-leluel.github.io/leniraleitao1929-leluel/casos/lk.html)
