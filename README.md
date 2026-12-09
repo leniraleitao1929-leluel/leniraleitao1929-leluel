@@ -112,7 +112,7 @@ O estúdio de conteúdos da LELUEL. A pessoa conta a sua marca e recebe 30 publi
 
 <a href="https://leniraleitao1929-leluel.github.io/leniraleitao1929-leluel/casos/academia-origem.html"><img src="projetos/academia-origem.png" alt="Academia ORIGEM" width="100%"></a>
 
-**[Academia ORIGEM](https://academia-origem-preparacao.lovable.app)**<br>
+**[Academia ORIGEM](https://academia-origem.lovable.app)**<br>
 <sub>APP · ENSINO E COMUNIDADE</sub>
 
 A plataforma de estudo do meu ebook e do meu workshop. Cada aluna encontra as aulas, os prompts já preenchidos com as suas respostas, um passaporte de carimbos e a turma. No dia do workshop tem o horário ao vivo e um botão «Preciso de ajuda». Eu acompanho tudo num painel em tempo real, e a ligação à Hotmart dá e retira acessos sozinha. [Como foi feita](https://leniraleitao1929-leluel.github.io/leniraleitao1929-leluel/casos/academia-origem.html)
